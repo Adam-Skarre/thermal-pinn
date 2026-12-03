@@ -1,0 +1,780 @@
+{
+ "A_vanilla": {
+  "label": "A. Vanilla PINN (soft BCs, equal weights)",
+  "seeds": [
+   0,
+   1
+  ],
+  "n_params": 12929,
+  "train_seconds": 199.57887315750122,
+  "in_distribution.rel_l2.median": {
+   "mean": 0.4411124474772069,
+   "min": 0.4186139138470085,
+   "max": 0.46361098110740534
+  },
+  "in_distribution.rel_l2.p90": {
+   "mean": 0.6332043432656091,
+   "min": 0.6171830994618094,
+   "max": 0.6492255870694089
+  },
+  "in_distribution.peak_err.median": {
+   "mean": 0.08721618571462769,
+   "min": 0.08128145001829845,
+   "max": 0.09315092141095695
+  },
+  "in_distribution.peak_err.p90": {
+   "mean": 0.3245534439772533,
+   "min": 0.31757518098140897,
+   "max": 0.33153170697309764
+  },
+  "ood_strong_convection.rel_l2.median": {
+   "mean": 0.3352029453961407,
+   "min": 0.30287975397166456,
+   "max": 0.3675261368206168
+  },
+  "ood_strong_convection.rel_l2.p90": {
+   "mean": 1.1286300664435398,
+   "min": 1.0096548430127434,
+   "max": 1.2476052898743364
+  },
+  "ood_strong_convection.peak_err.median": {
+   "mean": 0.028933396697145407,
+   "min": 0.007389253512999281,
+   "max": 0.050477539881291535
+  },
+  "ood_strong_convection.peak_err.p90": {
+   "mean": 0.07045084990265632,
+   "min": 0.015949487389527985,
+   "max": 0.12495221241578466
+  },
+  "ood_source_near_edge.rel_l2.median": {
+   "mean": 0.44213075106455746,
+   "min": 0.43106133238775135,
+   "max": 0.45320016974136357
+  },
+  "ood_source_near_edge.rel_l2.p90": {
+   "mean": 0.6267806878067647,
+   "min": 0.5976710078768301,
+   "max": 0.6558903677366992
+  },
+  "ood_source_near_edge.peak_err.median": {
+   "mean": 0.10181563050280507,
+   "min": 0.09177028946439456,
+   "max": 0.11186097154121558
+  },
+  "ood_source_near_edge.peak_err.p90": {
+   "mean": 0.2748927808493572,
+   "min": 0.24636265731346635,
+   "max": 0.3034229043852481
+  },
+  "solver_ms": 46.26274337499936,
+  "surrogate_ms": 6.523937906248278
+ },
+ "B_hard_bc": {
+  "label": "B. + hard Dirichlet constraint",
+  "seeds": [
+   0,
+   1
+  ],
+  "n_params": 12929,
+  "train_seconds": 195.1162201166153,
+  "in_distribution.rel_l2.median": {
+   "mean": 0.3828873096430701,
+   "min": 0.3823814978516291,
+   "max": 0.3833931214345111
+  },
+  "in_distribution.rel_l2.p90": {
+   "mean": 0.5245769809222851,
+   "min": 0.5153881286983233,
+   "max": 0.5337658331462469
+  },
+  "in_distribution.peak_err.median": {
+   "mean": 0.11551354616401462,
+   "min": 0.11517450890416689,
+   "max": 0.11585258342386234
+  },
+  "in_distribution.peak_err.p90": {
+   "mean": 0.26725741458128016,
+   "min": 0.263995493602436,
+   "max": 0.27051933556012425
+  },
+  "ood_strong_convection.rel_l2.median": {
+   "mean": 0.37078513260893564,
+   "min": 0.3043600552830885,
+   "max": 0.43721020993478277
+  },
+  "ood_strong_convection.rel_l2.p90": {
+   "mean": 1.1910351549650693,
+   "min": 1.0418489590268922,
+   "max": 1.3402213509032463
+  },
+  "ood_strong_convection.peak_err.median": {
+   "mean": 0.026017138382856134,
+   "min": 0.015548905796944434,
+   "max": 0.03648537096876783
+  },
+  "ood_strong_convection.peak_err.p90": {
+   "mean": 0.07935861931425825,
+   "min": 0.056183251255006575,
+   "max": 0.10253398737350994
+  },
+  "ood_source_near_edge.rel_l2.median": {
+   "mean": 0.29116792418879256,
+   "min": 0.2577353200596363,
+   "max": 0.32460052831794883
+  },
+  "ood_source_near_edge.rel_l2.p90": {
+   "mean": 0.4278771540292845,
+   "min": 0.4248671434790089,
+   "max": 0.4308871645795601
+  },
+  "ood_source_near_edge.peak_err.median": {
+   "mean": 0.2056686313477621,
+   "min": 0.18904596081833513,
+   "max": 0.22229130187718904
+  },
+  "ood_source_near_edge.peak_err.p90": {
+   "mean": 0.2641221431322414,
+   "min": 0.24119034929330174,
+   "max": 0.2870539369711811
+  },
+  "solver_ms": 46.2475036406218,
+  "surrogate_ms": 6.487395124999296
+ },
+ "C_balanced": {
+  "label": "C. + grad-norm loss balancing",
+  "seeds": [
+   0,
+   1
+  ],
+  "n_params": 12929,
+  "train_seconds": 192.77561628818512,
+  "in_distribution.rel_l2.median": {
+   "mean": 0.08096989619014805,
+   "min": 0.06957999145997884,
+   "max": 0.09235980092031727
+  },
+  "in_distribution.rel_l2.p90": {
+   "mean": 0.1532239623309775,
+   "min": 0.11422955483095758,
+   "max": 0.19221836983099738
+  },
+  "in_distribution.peak_err.median": {
+   "mean": 0.024610061984641746,
+   "min": 0.018090445662441237,
+   "max": 0.031129678306842254
+  },
+  "in_distribution.peak_err.p90": {
+   "mean": 0.09023318269765601,
+   "min": 0.06775315549012517,
+   "max": 0.11271320990518685
+  },
+  "ood_strong_convection.rel_l2.median": {
+   "mean": 0.2728775091512515,
+   "min": 0.25386894107391367,
+   "max": 0.2918860772285893
+  },
+  "ood_strong_convection.rel_l2.p90": {
+   "mean": 0.9063593097908983,
+   "min": 0.8594343458056175,
+   "max": 0.9532842737761791
+  },
+  "ood_strong_convection.peak_err.median": {
+   "mean": 0.07721158919596421,
+   "min": 0.057809880585186255,
+   "max": 0.09661329780674219
+  },
+  "ood_strong_convection.peak_err.p90": {
+   "mean": 0.19794917273143559,
+   "min": 0.13002306405579991,
+   "max": 0.2658752814070713
+  },
+  "ood_source_near_edge.rel_l2.median": {
+   "mean": 0.2949095782834391,
+   "min": 0.28652277163371,
+   "max": 0.3032963849331683
+  },
+  "ood_source_near_edge.rel_l2.p90": {
+   "mean": 0.4872394215768069,
+   "min": 0.48663016851085944,
+   "max": 0.48784867464275433
+  },
+  "ood_source_near_edge.peak_err.median": {
+   "mean": 0.196413816961373,
+   "min": 0.18026579203562898,
+   "max": 0.21256184188711705
+  },
+  "ood_source_near_edge.peak_err.p90": {
+   "mean": 0.2944113603138363,
+   "min": 0.2930374345209067,
+   "max": 0.29578528610676585
+  },
+  "solver_ms": 43.54064473437802,
+  "surrogate_ms": 6.458241593755076
+ },
+ "D_maxmean_bal": {
+  "label": "D. C with max/mean balancing (2021 rule)",
+  "seeds": [
+   0
+  ],
+  "n_params": 12929,
+  "train_seconds": 183.71734237670898,
+  "in_distribution.rel_l2.median": {
+   "mean": 0.8432529710409997,
+   "min": 0.8432529710409997,
+   "max": 0.8432529710409997
+  },
+  "in_distribution.rel_l2.p90": {
+   "mean": 0.8954373092057384,
+   "min": 0.8954373092057384,
+   "max": 0.8954373092057384
+  },
+  "in_distribution.peak_err.median": {
+   "mean": 0.905612120731166,
+   "min": 0.905612120731166,
+   "max": 0.905612120731166
+  },
+  "in_distribution.peak_err.p90": {
+   "mean": 0.9265693409860424,
+   "min": 0.9265693409860424,
+   "max": 0.9265693409860424
+  },
+  "ood_strong_convection.rel_l2.median": {
+   "mean": 1.1520877569245085,
+   "min": 1.1520877569245085,
+   "max": 1.1520877569245085
+  },
+  "ood_strong_convection.rel_l2.p90": {
+   "mean": 1.5211931072748122,
+   "min": 1.5211931072748122,
+   "max": 1.5211931072748122
+  },
+  "ood_strong_convection.peak_err.median": {
+   "mean": 0.8087891483433722,
+   "min": 0.8087891483433722,
+   "max": 0.8087891483433722
+  },
+  "ood_strong_convection.peak_err.p90": {
+   "mean": 0.8441588431793554,
+   "min": 0.8441588431793554,
+   "max": 0.8441588431793554
+  },
+  "ood_source_near_edge.rel_l2.median": {
+   "mean": 0.8586590125419761,
+   "min": 0.8586590125419761,
+   "max": 0.8586590125419761
+  },
+  "ood_source_near_edge.rel_l2.p90": {
+   "mean": 1.0139013465981708,
+   "min": 1.0139013465981708,
+   "max": 1.0139013465981708
+  },
+  "ood_source_near_edge.peak_err.median": {
+   "mean": 0.8872520593676584,
+   "min": 0.8872520593676584,
+   "max": 0.8872520593676584
+  },
+  "ood_source_near_edge.peak_err.p90": {
+   "mean": 0.9015374784274313,
+   "min": 0.9015374784274313,
+   "max": 0.9015374784274313
+  },
+  "solver_ms": 43.7028354843747,
+  "surrogate_ms": 6.128937296878689
+ },
+ "E_source_sampling": {
+  "label": "E. C with source-aware sampling",
+  "seeds": [
+   0
+  ],
+  "n_params": 12929,
+  "train_seconds": 184.8903751373291,
+  "in_distribution.rel_l2.median": {
+   "mean": 0.13371160615138483,
+   "min": 0.13371160615138483,
+   "max": 0.13371160615138483
+  },
+  "in_distribution.rel_l2.p90": {
+   "mean": 0.22668123439863488,
+   "min": 0.22668123439863488,
+   "max": 0.22668123439863488
+  },
+  "in_distribution.peak_err.median": {
+   "mean": 0.02732494291792594,
+   "min": 0.02732494291792594,
+   "max": 0.02732494291792594
+  },
+  "in_distribution.peak_err.p90": {
+   "mean": 0.10451836284746878,
+   "min": 0.10451836284746878,
+   "max": 0.10451836284746878
+  },
+  "ood_strong_convection.rel_l2.median": {
+   "mean": 0.688978594282291,
+   "min": 0.688978594282291,
+   "max": 0.688978594282291
+  },
+  "ood_strong_convection.rel_l2.p90": {
+   "mean": 1.7558868491487438,
+   "min": 1.7558868491487438,
+   "max": 1.7558868491487438
+  },
+  "ood_strong_convection.peak_err.median": {
+   "mean": 0.030738207534481143,
+   "min": 0.030738207534481143,
+   "max": 0.030738207534481143
+  },
+  "ood_strong_convection.peak_err.p90": {
+   "mean": 0.13840224207416454,
+   "min": 0.13840224207416454,
+   "max": 0.13840224207416454
+  },
+  "ood_source_near_edge.rel_l2.median": {
+   "mean": 0.26346020554383776,
+   "min": 0.26346020554383776,
+   "max": 0.26346020554383776
+  },
+  "ood_source_near_edge.rel_l2.p90": {
+   "mean": 0.5456791271136819,
+   "min": 0.5456791271136819,
+   "max": 0.5456791271136819
+  },
+  "ood_source_near_edge.peak_err.median": {
+   "mean": 0.10567782433733706,
+   "min": 0.10567782433733706,
+   "max": 0.10567782433733706
+  },
+  "ood_source_near_edge.peak_err.p90": {
+   "mean": 0.19059297017416593,
+   "min": 0.19059297017416593,
+   "max": 0.19059297017416593
+  },
+  "solver_ms": 42.749080796873784,
+  "surrogate_ms": 6.210413234377654
+ },
+ "F_rad_sampling": {
+  "label": "F. C with RAD adaptive sampling",
+  "seeds": [
+   0,
+   1
+  ],
+  "n_params": 12929,
+  "train_seconds": 191.71647238731384,
+  "in_distribution.rel_l2.median": {
+   "mean": 0.08524697916321897,
+   "min": 0.08220004272889661,
+   "max": 0.08829391559754131
+  },
+  "in_distribution.rel_l2.p90": {
+   "mean": 0.15255563924009535,
+   "min": 0.14719044670764178,
+   "max": 0.15792083177254893
+  },
+  "in_distribution.peak_err.median": {
+   "mean": 0.02011152928059452,
+   "min": 0.017160268993930777,
+   "max": 0.02306278956725826
+  },
+  "in_distribution.peak_err.p90": {
+   "mean": 0.08341239357543356,
+   "min": 0.07138513812722588,
+   "max": 0.09543964902364124
+  },
+  "ood_strong_convection.rel_l2.median": {
+   "mean": 0.35701877793178255,
+   "min": 0.2793934711649505,
+   "max": 0.4346440846986146
+  },
+  "ood_strong_convection.rel_l2.p90": {
+   "mean": 1.3011811770799584,
+   "min": 1.1722425396064782,
+   "max": 1.4301198145534388
+  },
+  "ood_strong_convection.peak_err.median": {
+   "mean": 0.03249522906907802,
+   "min": 0.027232952537011447,
+   "max": 0.03775750560114459
+  },
+  "ood_strong_convection.peak_err.p90": {
+   "mean": 0.09090729029630043,
+   "min": 0.08076313391632227,
+   "max": 0.10105144667627859
+  },
+  "ood_source_near_edge.rel_l2.median": {
+   "mean": 0.24645169759719476,
+   "min": 0.24106970087706764,
+   "max": 0.2518336943173219
+  },
+  "ood_source_near_edge.rel_l2.p90": {
+   "mean": 0.5093901330235338,
+   "min": 0.5018502776462983,
+   "max": 0.5169299884007693
+  },
+  "ood_source_near_edge.peak_err.median": {
+   "mean": 0.10473677310244447,
+   "min": 0.10217266360865283,
+   "max": 0.1073008825962361
+  },
+  "ood_source_near_edge.peak_err.p90": {
+   "mean": 0.17895262202807277,
+   "min": 0.1615901932170867,
+   "max": 0.19631505083905887
+  },
+  "solver_ms": 48.21583756249481,
+  "surrogate_ms": 6.6465703906217755
+ },
+ "G_energy_loss": {
+  "label": "G. C + energy-balance loss",
+  "seeds": [
+   0
+  ],
+  "n_params": 12929,
+  "train_seconds": 273.1901683807373,
+  "in_distribution.rel_l2.median": {
+   "mean": 0.08886852645911746,
+   "min": 0.08886852645911746,
+   "max": 0.08886852645911746
+  },
+  "in_distribution.rel_l2.p90": {
+   "mean": 0.16965450715151353,
+   "min": 0.16965450715151353,
+   "max": 0.16965450715151353
+  },
+  "in_distribution.peak_err.median": {
+   "mean": 0.031059724739601235,
+   "min": 0.031059724739601235,
+   "max": 0.031059724739601235
+  },
+  "in_distribution.peak_err.p90": {
+   "mean": 0.08127368881840331,
+   "min": 0.08127368881840331,
+   "max": 0.08127368881840331
+  },
+  "ood_strong_convection.rel_l2.median": {
+   "mean": 0.31155361202717335,
+   "min": 0.31155361202717335,
+   "max": 0.31155361202717335
+  },
+  "ood_strong_convection.rel_l2.p90": {
+   "mean": 0.9163712983500557,
+   "min": 0.9163712983500557,
+   "max": 0.9163712983500557
+  },
+  "ood_strong_convection.peak_err.median": {
+   "mean": 0.06396135026920147,
+   "min": 0.06396135026920147,
+   "max": 0.06396135026920147
+  },
+  "ood_strong_convection.peak_err.p90": {
+   "mean": 0.11211800301345094,
+   "min": 0.11211800301345094,
+   "max": 0.11211800301345094
+  },
+  "ood_source_near_edge.rel_l2.median": {
+   "mean": 0.4124415516194393,
+   "min": 0.4124415516194393,
+   "max": 0.4124415516194393
+  },
+  "ood_source_near_edge.rel_l2.p90": {
+   "mean": 0.7218647413588775,
+   "min": 0.7218647413588775,
+   "max": 0.7218647413588775
+  },
+  "ood_source_near_edge.peak_err.median": {
+   "mean": 0.22573540911738826,
+   "min": 0.22573540911738826,
+   "max": 0.22573540911738826
+  },
+  "ood_source_near_edge.peak_err.p90": {
+   "mean": 0.3184715006173093,
+   "min": 0.3184715006173093,
+   "max": 0.3184715006173093
+  },
+  "solver_ms": 46.17790581249892,
+  "surrogate_ms": 6.4792661875046065
+ },
+ "H_wide": {
+  "label": "H. C with wider net (5x128)",
+  "seeds": [
+   0,
+   1
+  ],
+  "n_params": 66945,
+  "train_seconds": 638.4360300302505,
+  "in_distribution.rel_l2.median": {
+   "mean": 0.05264692515592261,
+   "min": 0.05127714246096285,
+   "max": 0.054016707850882376
+  },
+  "in_distribution.rel_l2.p90": {
+   "mean": 0.10084052464241375,
+   "min": 0.09565617225251903,
+   "max": 0.10602487703230845
+  },
+  "in_distribution.peak_err.median": {
+   "mean": 0.01500051309370265,
+   "min": 0.014410033922516996,
+   "max": 0.015590992264888302
+  },
+  "in_distribution.peak_err.p90": {
+   "mean": 0.06154872085813416,
+   "min": 0.06061745415916718,
+   "max": 0.06247998755710115
+  },
+  "ood_strong_convection.rel_l2.median": {
+   "mean": 0.27327757968031896,
+   "min": 0.19252217140255518,
+   "max": 0.3540329879580828
+  },
+  "ood_strong_convection.rel_l2.p90": {
+   "mean": 0.9038723361712666,
+   "min": 0.7699572957000803,
+   "max": 1.0377873766424528
+  },
+  "ood_strong_convection.peak_err.median": {
+   "mean": 0.05065784215194982,
+   "min": 0.04740824413403474,
+   "max": 0.05390744016986491
+  },
+  "ood_strong_convection.peak_err.p90": {
+   "mean": 0.16393451094138778,
+   "min": 0.15765601196362394,
+   "max": 0.17021300991915161
+  },
+  "ood_source_near_edge.rel_l2.median": {
+   "mean": 0.24078742001111447,
+   "min": 0.2391443434504471,
+   "max": 0.24243049657178184
+  },
+  "ood_source_near_edge.rel_l2.p90": {
+   "mean": 0.39746827480092306,
+   "min": 0.3847766214780512,
+   "max": 0.4101599281237949
+  },
+  "ood_source_near_edge.peak_err.median": {
+   "mean": 0.183214289471516,
+   "min": 0.17931442068578246,
+   "max": 0.18711415825724953
+  },
+  "ood_source_near_edge.peak_err.p90": {
+   "mean": 0.2739976735160027,
+   "min": 0.2728068469288202,
+   "max": 0.27518850010318524
+  },
+  "solver_ms": 46.8459648593722,
+  "surrogate_ms": 21.174205062500562
+ },
+ "I_data_16": {
+  "label": "I. Data-only MLP, 16 solver solutions",
+  "seeds": [
+   0,
+   1
+  ],
+  "n_params": 12929,
+  "train_seconds": 34.71129500865936,
+  "in_distribution.rel_l2.median": {
+   "mean": 0.0802366235728597,
+   "min": 0.07142708303911116,
+   "max": 0.08904616410660823
+  },
+  "in_distribution.rel_l2.p90": {
+   "mean": 0.2652889332693304,
+   "min": 0.15680940446316285,
+   "max": 0.3737684620754979
+  },
+  "in_distribution.peak_err.median": {
+   "mean": 0.025444064460356415,
+   "min": 0.017904656231124208,
+   "max": 0.03298347268958862
+  },
+  "in_distribution.peak_err.p90": {
+   "mean": 0.09303447734470188,
+   "min": 0.08413250796667221,
+   "max": 0.10193644672273156
+  },
+  "ood_strong_convection.rel_l2.median": {
+   "mean": 0.8246732095511584,
+   "min": 0.6147428072160768,
+   "max": 1.03460361188624
+  },
+  "ood_strong_convection.rel_l2.p90": {
+   "mean": 2.3733725032296933,
+   "min": 1.436782860860851,
+   "max": 3.309962145598536
+  },
+  "ood_strong_convection.peak_err.median": {
+   "mean": 0.07925404283669349,
+   "min": 0.04821077380142041,
+   "max": 0.11029731187196658
+  },
+  "ood_strong_convection.peak_err.p90": {
+   "mean": 0.2696607616125364,
+   "min": 0.1865353593193875,
+   "max": 0.3527861639056853
+  },
+  "ood_source_near_edge.rel_l2.median": {
+   "mean": 0.6042467870222975,
+   "min": 0.3239520804549392,
+   "max": 0.8845414935896558
+  },
+  "ood_source_near_edge.rel_l2.p90": {
+   "mean": 1.5223184575504605,
+   "min": 0.6517590760076252,
+   "max": 2.3928778390932957
+  },
+  "ood_source_near_edge.peak_err.median": {
+   "mean": 0.2451030698449715,
+   "min": 0.24416049650078453,
+   "max": 0.24604564318915842
+  },
+  "ood_source_near_edge.peak_err.p90": {
+   "mean": 0.40431132462873587,
+   "min": 0.37423654640835424,
+   "max": 0.4343861028491175
+  },
+  "solver_ms": 44.09427945312672,
+  "surrogate_ms": 6.1122120781291756
+ },
+ "J_data_64": {
+  "label": "J. Data-only MLP, 64 solver solutions",
+  "seeds": [
+   0,
+   1
+  ],
+  "n_params": 12929,
+  "train_seconds": 32.775994658470154,
+  "in_distribution.rel_l2.median": {
+   "mean": 0.029429023405007915,
+   "min": 0.026143353273970615,
+   "max": 0.03271469353604521
+  },
+  "in_distribution.rel_l2.p90": {
+   "mean": 0.1089639852894877,
+   "min": 0.10290357521864597,
+   "max": 0.11502439536032942
+  },
+  "in_distribution.peak_err.median": {
+   "mean": 0.019229192301747994,
+   "min": 0.015895243046914524,
+   "max": 0.022563141556581463
+  },
+  "in_distribution.peak_err.p90": {
+   "mean": 0.06960884914813648,
+   "min": 0.06728693606934096,
+   "max": 0.07193076222693201
+  },
+  "ood_strong_convection.rel_l2.median": {
+   "mean": 0.4190104092901993,
+   "min": 0.3960273127581162,
+   "max": 0.44199350582228236
+  },
+  "ood_strong_convection.rel_l2.p90": {
+   "mean": 1.124040000699054,
+   "min": 0.9669149275946822,
+   "max": 1.281165073803426
+  },
+  "ood_strong_convection.peak_err.median": {
+   "mean": 0.10661729804361272,
+   "min": 0.048629178975766754,
+   "max": 0.1646054171114587
+  },
+  "ood_strong_convection.peak_err.p90": {
+   "mean": 0.18290698816702095,
+   "min": 0.10714760676857112,
+   "max": 0.2586663695654708
+  },
+  "ood_source_near_edge.rel_l2.median": {
+   "mean": 0.2393403409883598,
+   "min": 0.2380861772389104,
+   "max": 0.2405945047378092
+  },
+  "ood_source_near_edge.rel_l2.p90": {
+   "mean": 0.45946969426359,
+   "min": 0.41193745010497673,
+   "max": 0.5070019384222033
+  },
+  "ood_source_near_edge.peak_err.median": {
+   "mean": 0.21639738578149903,
+   "min": 0.204499782713285,
+   "max": 0.22829498884971305
+  },
+  "ood_source_near_edge.peak_err.p90": {
+   "mean": 0.3618853646081523,
+   "min": 0.35339139446888274,
+   "max": 0.37037933474742185
+  },
+  "solver_ms": 51.763687125003344,
+  "surrogate_ms": 6.994104500002152
+ },
+ "K_hybrid_16": {
+  "label": "K. Hybrid: C + 16 solver solutions",
+  "seeds": [
+   0,
+   1
+  ],
+  "n_params": 12929,
+  "train_seconds": 222.39698088169098,
+  "in_distribution.rel_l2.median": {
+   "mean": 0.05933942857330951,
+   "min": 0.04759475843646191,
+   "max": 0.07108409871015711
+  },
+  "in_distribution.rel_l2.p90": {
+   "mean": 0.10377407516555615,
+   "min": 0.10083563173758275,
+   "max": 0.10671251859352954
+  },
+  "in_distribution.peak_err.median": {
+   "mean": 0.01745538008902671,
+   "min": 0.015133524859640018,
+   "max": 0.019777235318413397
+  },
+  "in_distribution.peak_err.p90": {
+   "mean": 0.04537069008412482,
+   "min": 0.03735916413097212,
+   "max": 0.05338221603727753
+  },
+  "ood_strong_convection.rel_l2.median": {
+   "mean": 0.4155222091164329,
+   "min": 0.3263407116399354,
+   "max": 0.5047037065929304
+  },
+  "ood_strong_convection.rel_l2.p90": {
+   "mean": 1.2863550917375064,
+   "min": 1.1652485175998224,
+   "max": 1.4074616658751904
+  },
+  "ood_strong_convection.peak_err.median": {
+   "mean": 0.049297949753791065,
+   "min": 0.017725924665857436,
+   "max": 0.0808699748417247
+  },
+  "ood_strong_convection.peak_err.p90": {
+   "mean": 0.13868149827389878,
+   "min": 0.04584557070742913,
+   "max": 0.23151742584036844
+  },
+  "ood_source_near_edge.rel_l2.median": {
+   "mean": 0.2966059448700237,
+   "min": 0.28915469971219643,
+   "max": 0.3040571900278509
+  },
+  "ood_source_near_edge.rel_l2.p90": {
+   "mean": 0.48682289919769883,
+   "min": 0.4745796782021279,
+   "max": 0.4990661201932698
+  },
+  "ood_source_near_edge.peak_err.median": {
+   "mean": 0.17913343312387572,
+   "min": 0.1697363970938568,
+   "max": 0.18853046915389465
+  },
+  "ood_source_near_edge.peak_err.p90": {
+   "mean": 0.3060827560048714,
+   "min": 0.2923242937582753,
+   "max": 0.3198412182514675
+  },
+  "solver_ms": 47.20847940625106,
+  "surrogate_ms": 6.605752062498027
+ }
+}

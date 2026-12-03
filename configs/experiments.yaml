@@ -1,0 +1,24 @@
+# Every run: 6000 Adam steps, lr 1e-3 -> 1e-4, 2048 interior + 3x256 Neumann points/step.
+# Hyperparameter choices were made on the validation set (seed 2001), never the test sets.
+defaults:
+  steps: 6000
+  width: 64
+  depth: 4
+  encoding: plain
+  hard_bc: false
+  sampling: uniform
+  loss_balancing: none
+  seeds: [0, 1]
+
+runs:
+  A_vanilla:        {kind: pinn}
+  B_hard_bc:        {kind: pinn, hard_bc: true}
+  C_balanced:       {kind: pinn, hard_bc: true, loss_balancing: grad_norm}
+  D_maxmean_bal:    {kind: pinn, hard_bc: true, loss_balancing: max_mean, seeds: [0]}
+  E_source_sampling: {kind: pinn, hard_bc: true, loss_balancing: grad_norm, sampling: source_aware, seeds: [0]}
+  F_rad_sampling:   {kind: pinn, hard_bc: true, loss_balancing: grad_norm, sampling: rad}
+  G_energy_loss:    {kind: pinn, hard_bc: true, loss_balancing: grad_norm, energy_loss: true, seeds: [0]}
+  H_wide:           {kind: pinn, hard_bc: true, loss_balancing: grad_norm, width: 128, depth: 5}
+  I_data_16:        {kind: data, hard_bc: true, n_cases: 16}
+  J_data_64:        {kind: data, hard_bc: true, n_cases: 64}
+  K_hybrid_16:      {kind: hybrid, hard_bc: true, loss_balancing: grad_norm, n_cases: 16}
